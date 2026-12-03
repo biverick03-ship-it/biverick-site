@@ -62,9 +62,9 @@ footer{border-top:1px solid #1F1F23;padding:32px 24px;text-align:center;color:#7
      ============================================= -->
 <script>
 const LINKS = {
-  beatstars: "#",   // es. https://www.beatstars.com/tuonome
-  youtube:   "#",   // es. https://www.youtube.com/@tuocanale
-  spotify:   "#",   // link al tuo profilo artista Spotify
+  beatstars: "https://www.beatstars.com/biverick",
+  youtube:   "https://www.youtube.com/@BIVERICK",
+  spotify:   "https://open.spotify.com/artist/0IzYbVQxJphKpOOrXzwg44",
   instagram: "https://www.instagram.com/b1verick/",
   email:     "biverick03@gmail.com"
 };
@@ -113,11 +113,9 @@ const LINKS = {
 <a class="link" data-link="youtube" href="#" target="_blank" rel="noopener" data-i18n="video_sub">Iscriviti al canale →</a>
 </div>
 <div class="grid">
-<!-- Per ogni video: sostituisci VIDEO_ID con l'ID del video (la parte dopo v= nel link YouTube) -->
-<div class="ph" style="aspect-ratio:16/9">[VIDEO 1]</div>
-<div class="ph" style="aspect-ratio:16/9">[VIDEO 2]</div>
-<div class="ph" style="aspect-ratio:16/9">[VIDEO 3]</div>
-<!-- esempio: <iframe class="embed" style="aspect-ratio:16/9" src="https://www.youtube.com/embed/VIDEO_ID" title="Video" allowfullscreen></iframe> -->
+<iframe class="embed" style="aspect-ratio:16/9" src="https://www.youtube.com/embed/nYB8VCsRXIA" title="Video YouTube 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe class="embed" style="aspect-ratio:16/9" src="https://www.youtube.com/embed/qr6O66yfD0A" title="Video YouTube 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe class="embed" style="aspect-ratio:16/9" src="https://www.youtube.com/embed/WfSmIWsE6_Q" title="Video YouTube 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 </div>
 </section>
@@ -126,9 +124,9 @@ const LINKS = {
 <div class="wrap">
 <h2 data-i18n="lic_title" style="margin-bottom:32px">Licenze</h2>
 <div class="grid">
-<div class="card"><span class="display" style="font-size:24px;font-weight:700">Lease MP3</span><span class="lic-price">[PREZZO]</span><span class="muted" data-i18n="lic_mp3">File MP3, uso non esclusivo.</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
-<div class="card"><span class="display" style="font-size:24px;font-weight:700">Lease WAV</span><span class="lic-price">[PREZZO]</span><span class="muted" data-i18n="lic_wav">File WAV di qualità superiore, uso non esclusivo.</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
-<div class="card"><span class="display" style="font-size:24px;font-weight:700" data-i18n="lic_ex_name">Esclusiva</span><span class="lic-price">[PREZZO]</span><span class="muted" data-i18n="lic_ex">Il beat diventa solo tuo, con le tracce separate (stems).</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
+<div class="card"><span class="display" style="font-size:24px;font-weight:700">Basic License MP3</span><span class="lic-price">29.99$</span><span class="muted" data-i18n="lic_mp3">File MP3, uso non esclusivo.</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
+<div class="card"><span class="display" style="font-size:24px;font-weight:700">Premium License MP3+WAV</span><span class="lic-price">49.99$</span><span class="muted" data-i18n="lic_wav">File WAV di qualità superiore, uso non esclusivo.</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
+<div class="card"><span class="display" style="font-size:24px;font-weight:700">Unlimited STEMS</span><span class="lic-price">79.99$</span><a class="btn btn-line" data-link="beatstars" href="#" target="_blank" rel="noopener" style="margin-top:auto;justify-content:center" data-i18n="lic_btn">Scegli su BeatStars</a></div>
 </div>
 </div>
 </section>
@@ -154,12 +152,9 @@ const LINKS = {
 <a class="btn btn-pink" data-link="spotify" href="#" target="_blank" rel="noopener" data-i18n="sp_profile">Il mio profilo Spotify</a>
 </div>
 <div class="grid">
-<!-- Per ogni brano: sostituisci TRACK_ID con l'ID del brano (Spotify > Condividi > Copia link: la parte dopo /track/) -->
-<div class="ph" style="min-height:152px">[BRANO 1]</div>
-<div class="ph" style="min-height:152px">[BRANO 2]</div>
-<div class="ph" style="min-height:152px">[BRANO 3]</div>
-<div class="ph" style="min-height:152px">[BRANO 4]</div>
-<!-- esempio: <iframe class="embed" style="height:152px" src="https://open.spotify.com/embed/track/TRACK_ID" title="Spotify" allow="encrypted-media"></iframe> -->
+<iframe class="embed" style="height:152px" src="https://open.spotify.com/embed/track/7wfWJLf46ZL5RDSrEktYzx" title="Brano Spotify 1" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<iframe class="embed" style="height:152px" src="https://open.spotify.com/embed/track/7H7GeiHGf7ZIi0DtvVKa9L" title="Brano Spotify 2" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<iframe class="embed" style="height:152px" src="https://open.spotify.com/embed/track/2E1eunwPiSqLj2BdFHMOZp" title="Brano Spotify 3" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
 </div>
 </div>
 </section>
@@ -195,7 +190,7 @@ const EN = {
   beat_title:"Latest beats", beat_all:"Full catalog on BeatStars →", beat_ph:"BeatStars store player goes here",
   video_title:"From my YouTube channel", video_sub:"Subscribe →",
   lic_title:"Licenses", lic_mp3:"MP3 file, non-exclusive use.", lic_wav:"High-quality WAV file, non-exclusive use.",
-  lic_ex_name:"Exclusive", lic_ex:"The beat is yours only, with separate tracks (stems).", lic_btn:"Choose on BeatStars",
+  lic_btn:"Choose on BeatStars",
   bio_title:"About me", bio_tag:"18 y.o. Trap Producer",
   bio_1:"Welcome to my store. I'm an 18-year-old music producer from Italy with 4 years of experience delivering high-quality, industry-ready beats.",
   bio_2:"I specialize in trap and rap type beats, with a strong focus on the freshest and most innovative sounds. If you're looking for bouncy, energetic, modern rhythms, you're in the right place: I cook up street and mainstream beats inspired by artists like Shiva, Astro and Sfera Ebbasta and today's urban scene.",
